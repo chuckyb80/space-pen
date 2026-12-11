@@ -22,11 +22,11 @@
     "url": "https://github.com/atom/space-pen/issues"
   },
   "devDependencies": {
-    "express": "~3.4.0",
+    "express": "~5.3.0",
     "coffee-script": "~1.6.3",
     "grunt-contrib-coffee": "~0.7.0",
     "grunt-cli": "~0.1.8",
-    "grunt": "~0.4.1",
+    "grunt": "~1.6.3",
     "grunt-coffeelint": "0.0.6",
     "browserify": "~2.34.1",
     "jasmine-focused": "~0.15.0",
@@ -37,7 +37,7 @@
   },
   "dependencies": {
     "grim": "^1.0.0",
-    "jquery": "2.1.4",
+    "jquery": "3.5.0",
     "underscore-plus": "1.x"
   }
 }
